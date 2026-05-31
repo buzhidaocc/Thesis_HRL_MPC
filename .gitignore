@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.Zone.Identifier
+*Zone.Identifier
+
+.venv/
+venv/
+env/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+.DS_Store
+Thumbs.db
